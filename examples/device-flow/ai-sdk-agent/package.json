@@ -1,0 +1,43 @@
+{
+  "name": "@auth0/auth0-ai-js-examples-device-flow-ai-sdk-agent",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "queue-job": "tsx --env-file=.env.local src/queue/index.ts",
+    "worker": "tsx --env-file=.env.local src/worker/index.ts",
+    "docker:up": "docker compose --env-file .env.local up -d",
+    "docker:down": "docker compose --env-file .env.local down -v"
+  },
+  "author": {
+    "name": "Auth0 Inc.",
+    "url": "https://auth0.com"
+  },
+  "license": "Apache-2.0",
+  "description": "",
+  "dependencies": {
+    "@ai-sdk/fireworks": "^0.1.8",
+    "@ai-sdk/openai": "1.1.9",
+    "@ai-sdk/provider-utils": "^2.1.8",
+    "@ai-sdk/ui-utils": "^1.1.14",
+    "@auth0/ai-redis": "*",
+    "@auth0/ai-vercel": "*",
+    "@auth0/auth0-ai-js-tools-login-helper": "file:../../tools/login-helper",
+    "ai": "^4.1.54",
+    "bullmq": "^5.41.5",
+    "date-fns": "^4.1.0",
+    "dotenv": "^16.4.5",
+    "ioredis": "^5.6.0",
+    "ms": "^2.1.3",
+    "nodemailer": "^6.10.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@eslint/compat": "^1.2.8",
+    "@types/node": "^22.13.10",
+    "@types/nodemailer": "^6.4.17",
+    "eslint": "^9",
+    "tsx": "^4.19.1",
+    "typescript": "^5.6.3",
+    "typescript-eslint": "^8.29.1"
+  }
+}

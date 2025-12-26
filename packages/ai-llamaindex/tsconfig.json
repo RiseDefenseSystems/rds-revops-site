@@ -1,0 +1,11 @@
+{
+  "extends": "../../tools/tsconfig/base.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "outDir": "./dist",
+    "paths": {
+      "#interrupts": ["src/interrupts"]
+    }
+  },
+  "include": ["src/**/*"]
+}

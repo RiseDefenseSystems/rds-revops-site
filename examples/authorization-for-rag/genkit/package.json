@@ -1,0 +1,26 @@
+{
+  "name": "@auth0/auth0-ai-js-examples-authorization-for-rag-genkit",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Demonstrates the usage of the Okta FGA with a genkit to query documents with permission checks.",
+  "x-type": "module",
+  "main": "index.js",
+  "author": {
+    "name": "Auth0 Inc.",
+    "url": "https://auth0.com"
+  },
+  "license": "Apache-2.0",
+  "scripts": {
+    "generate": "npx tsx ./helpers/create-indexer.ts",
+    "start": "npx tsx index.ts",
+    "fga:init": "npx tsx ./scripts/fga-init.ts"
+  },
+  "dependencies": {
+    "@auth0/ai-genkit": "*",
+    "genkit": "^1.5",
+    "genkitx-openai": "^0.20.2",
+    "@genkit-ai/dev-local-vectorstore": "^1.3.0",
+    "dotenv": "^16.4.5",
+    "@openfga/sdk": "^0.8.0"
+  }
+}
